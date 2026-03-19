@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "m2-sol"
+version = "0.1.0"
+description = "Dependencies for M2 coursework"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "numpy",
+    "matplotlib",
+    "pandas",
+    "scipy",
+    "optuna",
+    "ipykernel",
+]
+
+[tool.setuptools]
+packages = []
